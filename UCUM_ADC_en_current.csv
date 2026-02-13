@@ -77,6 +77,10 @@ mg,milligram,Unit of mass
 ug,microgram,Unit of mass
 ng,nanogram,Unit of mass
 pg,picogram,Unit of mass
+mm,millimetre,Unit of length
+um,micrometre,Unit of length
+nm,nanometre,Unit of length
+Ao,Ångström,Unit of length
 mg/kg,milligram per kilogram,Unit of concentration or dosage commonly used in the field of medicine and toxicology to express the quantity of substance in a particular context
 ug/kg,microgram per kilogram,"Unit of concentration or dosage. It represents the number of micrograms (one millionth of a gram) of a substance present within every kilogram (one thousand grams) of a given material, such as body weight or a sample"
 mg/m2,milligram per square metre,Unit of surface or areal density that measures the mass of a substance distributed over one square meter
